@@ -5,11 +5,10 @@
 | Компонент и сайт автора | Для чего нужен |
 |---|---|
 | [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) · Jonas Thedering | Применяет фильтры к выбранному микрофону в Windows. |
-| [TDR Kotelnikov](https://www.tokyodawn.net/tdr-kotelnikov/) · Tokyo Dawn Records | Смягчает перепады громкости. Степень сжатия можно изменить. |
-| [TDR Nova](https://www.tokyodawn.net/tdr-nova/) · Tokyo Dawn Records | Помогает сделать свистящие и шипящие звуки мягче. |
-| [LoudMax](https://loudmax.blogspot.com/) · Thomas Mundt | Ограничивает пики сигнала после обработки. |
 | [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) · Microsoft | Библиотеки для работы плагинов. Если они уже есть, отдельная установка может не понадобиться. |
 | [ReaPlugs](https://www.reaper.fm/reaplugs/) · Cockos | Необязательные плагины. ReaDelay нужен стандартному «Эху» и добавляет отражение некоторым другим эффектам пульта. Если в цепочке есть ReaGate, доступны его параметры. Мастер эти плагины не скачивает. |
+
+Начиная с 4.12.6 на Windows x64 программа больше не скачивает TDR Kotelnikov, TDR Nova и LoudMax: их работу выполняет встроенный модуль. Если они стоят от прежней версии, программа их не удаляет. На Windows ARM64 мастер по-прежнему предлагает [TDR Kotelnikov](https://www.tokyodawn.net/tdr-kotelnikov/), [TDR Nova](https://www.tokyodawn.net/tdr-nova/) (Tokyo Dawn Records) и [LoudMax](https://loudmax.blogspot.com/) (Thomas Mundt).
 
 Условия использования, лицензии и исходный код открытых компонентов доступны на сайтах авторов. В программу не включены файлы игры Dub Together.
 
@@ -22,6 +21,8 @@
 Удаление «Голос Студио» оставляет отдельно установленные программы и фильтры на месте. Если хочешь отключить обработку, выключи её до удаления в главном окне.
 
 ## Встроенные модули для микрофона
+
+**Громкость и свист.** Модуль `GolosDynV1` написан для «Голос Студио». Он приглушает паузы, выравнивает громкость, смягчает свистящие звуки и защищает от перегруза. Модуль читает настройки, сохранённые для ReaGate, TDR Kotelnikov, TDR Nova и LoudMax, но их кода в нём нет.
 
 **Шумодав.** Модуль `GolosCleanV1` убирает фоновый шум. Он основан на [DeepFilterNet3](https://github.com/Rikorose/DeepFilterNet) (Hendrik Schröter, лицензии MIT и Apache 2.0) и уже находится внутри программы. Тексты лицензий всех его частей собраны в файле [GolosClean.NOTICE.txt](GolosClean.NOTICE.txt).
 
