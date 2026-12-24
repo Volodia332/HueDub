@@ -5,7 +5,6 @@
 | Компонент и сайт автора | Для чего нужен |
 |---|---|
 | [Equalizer APO](https://sourceforge.net/projects/equalizerapo/) · Jonas Thedering | Применяет фильтры к выбранному микрофону в Windows. |
-| [Noise Suppression for Voice](https://github.com/werman/noise-suppression-for-voice) · werman | Уменьшает фоновый шум с помощью RNNoise. |
 | [TDR Kotelnikov](https://www.tokyodawn.net/tdr-kotelnikov/) · Tokyo Dawn Records | Смягчает перепады громкости. Степень сжатия можно изменить. |
 | [TDR Nova](https://www.tokyodawn.net/tdr-nova/) · Tokyo Dawn Records | Помогает сделать свистящие и шипящие звуки мягче. |
 | [LoudMax](https://loudmax.blogspot.com/) · Thomas Mundt | Ограничивает пики сигнала после обработки. |
@@ -23,6 +22,8 @@
 Удаление «Голос Студио» оставляет отдельно установленные программы и фильтры на месте. Если хочешь отключить обработку, выключи её до удаления в главном окне.
 
 ## Встроенные модули для микрофона
+
+**Шумодав.** Модуль `GolosCleanV1` убирает фоновый шум. Он основан на [DeepFilterNet3](https://github.com/Rikorose/DeepFilterNet) (Hendrik Schröter, лицензии MIT и Apache 2.0) и уже находится внутри программы. Тексты лицензий всех его частей собраны в файле [GolosClean.NOTICE.txt](GolosClean.NOTICE.txt).
 
 Начиная с 4.12.1 в приложении есть два модуля для Equalizer APO на Windows x64. `GolosVoiceV2` меняет высоту и тембр, `GolosColorV1` добавляет окраску для радио, рации и телефона. Установка модулей выполняется по выбору пользователя. Для работы с файлами WAV они не нужны.
 
